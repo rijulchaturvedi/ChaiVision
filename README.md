@@ -177,8 +177,8 @@ MIT License - see [LICENSE](LICENSE) file for details.
 ## Author
 
 **Rijul Chaturvedi**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Rijul Chaturvedi](https://linkedin.com/in/yourprofile)
+- GitHub: [@yourusername](https://github.com/rijulchaturvedi)
+- LinkedIn: [Rijul Chaturvedi](https://www.linkedin.com/in/rijul-chaturvedi/)
 
 ## Acknowledgments
 
